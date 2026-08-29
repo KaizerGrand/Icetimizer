@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "dev.kaizer.icetimize.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"minVersion": "0.8",
+	"client": [
+		"ClientChunkCacheMixin",
+		"ClientPacketListenerMixin",
+		"ConnectionAccessor",
+		"EntityRenderCullMixin",
+		"OptionsMixin",
+		"ParticleEngineMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
